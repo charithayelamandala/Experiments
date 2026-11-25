@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+            }
+             header{
+            background-color: skyblue;
+            padding: 15px;
+            text-align: center;
+        }
+        footer{
+            background-color: lavender;
+            padding: 10px;
+            text-align: center;
+        }
+        nav{
+            background-color: bisque;
+            padding: 10px;
+            text-align: center;
+        }
+        a{
+            margin: 10px;
+        }
+        main{
+            padding: 20px;
+            flex: 1;
+        }
+        section,article{
+            background-color: lightcyan;
+            padding: 10px;
+            margin: 10px;
+        }
+        aside{
+            background-color: lightgray;
+            padding: 10px;
+            margin: 10px;
+        }
+    
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Student Activity Portal</h1>
+    </header>
+    <nav>
+        <a href="#events">Upcoming Events</a>
+        <a href="#activities">University Activities</a>
+        <a href="#register">Register for Events</a>
+    </nav>
+    <main>
+        <section id="events">
+            <h2>Upcoming Events</h2>
+            <article>
+                <h3>1.Hackathon</h3>
+                <p>November 25, C Block</p>
+            </article>
+            <article>
+                <h3>2.Cultural Fest</h3>
+                <p>March 11,Grounds</p>
+            </article>
+        </section>
+        <section id="activities">
+            <h2>University Activities</h2>
+            <article>
+                <h3>1.Coding Club</h3>
+                <p>Weekly practice sessions and projects</p>
+            </article>
+            <article>
+                <h2>2.Sports Council</h2>
+<p>Football,Basketball and cricketteams</p>
+            </article>
+        </section>
+        <section id="register">
+            <h2>Register for Events</h2>
+               <form action="#" method="post">
+    <label>Enter Your Name:</label>
+    <input type="text" name="t1"> <br><br>
+
+    <label>Enter Email:</label>
+    <input type="email" name="p1"> <br><br>
+<br><br>
+
+    <label>Gender:</label>
+    <input type="radio" name="r1">Male
+    <input type="radio" name="r1">Female
+    <br><br>
+
+    <label for="event">Choose event</label>
+        <select id="event" name="event">
+          <option value="hackathon">Hackathon</option>
+          <option value="fest">Cultural Fest</option>
+        </select>
+        <br><br>
+
+<label>Choose Activity:</label>
+    <input type="checkbox" name="c1">Coding Club
+    <input type="checkbox" name="c1">Sports Council
+    <br><br>
+
+        <label>Comments:</label>
+    <textarea rows="5px" cols="20px"></textarea> <br><br>
+        <br><br>
+        <input type="submit" value="SUBMIT">
+        <input type="reset" value="RESET">
+   </form> 
+            
+        </section>
+    </main>
+    <aside>
+    <h2>Notice</h2>
+    <p>Bring your student ID to every event.</p>
+  </aside>
+
+  <footer>
+    <p>&copy; 2026 Student Activity Portal</p>
+  </footer>
+</body>
+</html>
